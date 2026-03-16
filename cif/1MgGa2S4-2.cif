@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       S4MgGa2
+_chemical_formula_sum              "S4 Mg1 Ga2"
+_cell_length_a       3.7555603458584974
+_cell_length_b       3.755559076984123
+_cell_length_c       33.166634708264304
+_cell_angle_alpha    90.00000000000001
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00003281571792
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.33329114404295135  0.6666259882541749  0.36180939385477956  1.0000
+  S   S2        1.0  0.6666287148579602  0.3332861797105393  0.6381906061452205  1.0000
+  S   S3        1.0  0.6666212081822481  0.33329029214798866  0.45946693581603953  1.0000
+  S   S4        1.0  0.33328638450333176  0.666626201282017  0.5405322689623299  1.0000
+  Mg  Mg1       1.0  0.9999529787403256  0.9999590517019258  0.4999984272996174  1.0000
+  Ga  Ga1       1.0  0.3332956962892249  0.6666199090266607  0.6075848496377563  1.0000
+  Ga  Ga2       1.0  0.6666241094445491  0.33329230498355406  0.39241434425813726  1.0000

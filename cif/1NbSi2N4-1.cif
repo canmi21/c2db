@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       N4NbSi2
+_chemical_formula_sum              "N4 Nb1 Si2"
+_cell_length_a       2.9660223278454687
+_cell_length_b       2.9660355801688816
+_cell_length_c       31.02341259411943
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99892783903655
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  N   N1        1.0  0.3333171204073551  0.6666239173216408  0.3868046419327392  1.0000
+  N   N2        1.0  0.9999921676312374  0.9999819637793613  0.4595441207982559  1.0000
+  N   N3        1.0  0.9999885412114736  0.9999845589182709  0.5404500654662877  1.0000
+  N   N4        1.0  0.3333080884553797  0.6666304548155292  0.6131953580672606  1.0000
+  Nb  Nb1       1.0  0.6666626721565385  0.33331238255567486  0.4999960001933521  1.0000
+  Si  Si1       1.0  0.9999859709855963  0.9999634177468529  0.4029268191851272  1.0000
+  Si  Si2       1.0  0.9999780433120709  0.9999693183132067  0.5970709999627009  1.0000

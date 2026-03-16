@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Te4CdGa2
+_chemical_formula_sum              "Te4 Cd1 Ga2"
+_cell_length_a       4.330041368179102
+_cell_length_b       4.330035097092908
+_cell_length_c       31.02
+_cell_angle_alpha    90.00000000000001
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.97212460138437
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Te  Te1       1.0  0.3331064730225302  0.6668034054257624  0.32810740817426665  1.0000
+  Te  Te2       1.0  0.6668042462151462  0.3331073047784435  0.6718923776944866  1.0000
+  Te  Te3       1.0  0.6666680995831041  0.33325050935776573  0.4491663719370876  1.0000
+  Te  Te4       1.0  0.3332501016692916  0.6666676773332407  0.5508333537598884  1.0000
+  Cd  Cd1       1.0  0.9999565984400679  0.9999565889477403  0.49999989728225014  1.0000
+  Ga  Ga1       1.0  0.33309003631967027  0.6668220513166044  0.6340236087401556  1.0000
+  Ga  Ga2       1.0  0.6668244306201531  0.33309246867289083  0.3659761237287721  1.0000

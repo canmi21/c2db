@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Te4MgGa2
+_chemical_formula_sum              "Te4 Mg1 Ga2"
+_cell_length_a       4.285161584616566
+_cell_length_b       4.285160777872749
+_cell_length_c       31.02
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00103783157645
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Te  Te1       1.0  0.3333227564868711  0.6665948552195954  0.3300476339319018  1.0000
+  Te  Te2       1.0  0.6665966003318793  0.33332450249718043  0.6699523642718327  1.0000
+  Te  Te3       1.0  0.666613784275187  0.333290723835965  0.45132409543956653  1.0000
+  Te  Te4       1.0  0.3332909093154948  0.6666139855406304  0.5486759047138042  1.0000
+  Mg  Mg1       1.0  0.9999562052459702  0.9999562146951336  0.49999999760038805  1.0000
+  Ga  Ga1       1.0  0.33326818326428215  0.6666531848565944  0.6314281589696618  1.0000
+  Ga  Ga2       1.0  0.6666516617972448  0.33326666072359024  0.3685718435814662  1.0000

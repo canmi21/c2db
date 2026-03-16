@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Se4SrAl2
+_chemical_formula_sum              "Se4 Sr1 Al2"
+_cell_length_a       4.059097685956231
+_cell_length_b       4.05823095659386
+_cell_length_c       34.34677477561137
+_cell_angle_alpha    90.00000000000003
+_cell_angle_beta     89.99999999999996
+_cell_angle_gamma    119.99673405291729
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Se  Se1       1.0  0.3324826079699312  0.6664268099803804  0.34937778229241023  1.0000
+  Se  Se2       1.0  0.6657292347626225  0.33303740690018985  0.6506222177075897  1.0000
+  Se  Se3       1.0  0.6673325999444745  0.3332596269694832  0.44577277507693785  1.0000
+  Se  Se4       1.0  0.3350377387922992  0.6673660528085095  0.5542395879407769  1.0000
+  Sr  Sr1       1.0  0.0009609361939032279  0.0001322749772965041  0.5000058519114793  1.0000
+  Al  Al1       1.0  0.3323055086635069  0.666347951962575  0.6211433082141479  1.0000
+  Al  Al2       1.0  0.665844822954995  0.3331327643160349  0.37887010589272335  1.0000

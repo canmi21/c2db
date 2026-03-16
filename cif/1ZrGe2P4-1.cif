@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       P4ZrGe2
+_chemical_formula_sum              "P4 Zr1 Ge2"
+_cell_length_a       3.713591323837257
+_cell_length_b       3.71358249175675
+_cell_length_c       33.72956288559963
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99971855657282
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  P   P1        1.0  0.3332542032704208  0.6665926375319421  0.35577445602274416  1.0000
+  P   P2        1.0  0.666655031512946  0.33331600849253157  0.6442263621026878  1.0000
+  P   P3        1.0  0.6666243803819443  0.33328519689783026  0.4551780820178554  1.0000
+  P   P4        1.0  0.333293052949399  0.666625026400217  0.544841682081199  1.0000
+  Zr  Zr1       1.0  0.9999622659723945  0.9999673091965718  0.5000122164517457  1.0000
+  Ge  Ge1       1.0  0.3333198817599018  0.6666590218126345  0.6135999478693259  1.0000
+  Ge  Ge2       1.0  0.6665911904639241  0.3332547787640682  0.3864055449320724  1.0000

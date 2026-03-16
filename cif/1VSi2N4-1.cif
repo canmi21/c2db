@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       N4VSi2
+_chemical_formula_sum              "N4 V1 Si2"
+_cell_length_a       2.885975692195651
+_cell_length_b       2.8857356507270446
+_cell_length_c       30.9129702058574
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99443759790772
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  N   N1        1.0  0.33330518232605694  0.6666292760946363  0.388186574117237  1.0000
+  N   N2        1.0  0.9999911440935987  0.9999872733226617  0.46223663550197697  1.0000
+  N   N3        1.0  0.9999901074189929  0.9999844307479903  0.5377438142640115  1.0000
+  N   N4        1.0  0.3333032410752466  0.6666243030966518  0.611813425882763  1.0000
+  V   V1        1.0  0.6666587393463084  0.3333193077773941  0.49998745167005765  1.0000
+  Si  Si1       1.0  0.9999845257812106  0.9999732165764246  0.4053981078450338  1.0000
+  Si  Si2       1.0  0.9999821216450282  0.9999669085424767  0.5945926593180008  1.0000

@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Te4ZnGa2
+_chemical_formula_sum              "Te4 Zn1 Ga2"
+_cell_length_a       4.233909095185654
+_cell_length_b       4.233917916435324
+_cell_length_c       31.02
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.01121681280377
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Te  Te1       1.0  0.3314688521437526  0.6684184499216763  0.33113160462180086  1.0000
+  Te  Te2       1.0  0.6684436670402694  0.3314944071102946  0.6688685048843401  1.0000
+  Te  Te3       1.0  0.6662215133233848  0.3336902301545863  0.45384424292136155  1.0000
+  Te  Te4       1.0  0.33369537251898695  0.6662265523686554  0.5461558675998386  1.0000
+  Zn  Zn1       1.0  0.9999587869126557  0.9999586503764772  0.5000000558145306  1.0000
+  Ga  Ga1       1.0  0.3349122509952148  0.6650004119820966  0.6295047290917964  1.0000
+  Ga  Ga2       1.0  0.6649993065469815  0.3349114854934307  0.3704953827058841  1.0000

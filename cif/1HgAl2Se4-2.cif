@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Se4HgAl2
+_chemical_formula_sum              "Se4 Hg1 Al2"
+_cell_length_a       3.9949883604483047
+_cell_length_b       3.994981367151608
+_cell_length_c       33.90090143877602
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99988234165677
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Se  Se1       1.0  0.9999829496140598  0.9999703402287373  0.35397288835140944  1.0000
+  Se  Se2       1.0  0.9999502869288356  0.9999767869924787  0.6460271116485907  1.0000
+  Se  Se3       1.0  0.6666479767533801  0.33330113616711354  0.4532855016579694  1.0000
+  Se  Se4       1.0  0.33330605893891274  0.6666364128205958  0.5467212001823486  1.0000
+  Hg  Hg1       1.0  0.9999792552423568  0.9999676513804545  0.5000039475709106  1.0000
+  Al  Al1       1.0  0.3332832222173624  0.6666432664028005  0.6152808083055933  1.0000
+  Al  Al2       1.0  0.6666505472598486  0.33330473919651227  0.38472578162653204  1.0000

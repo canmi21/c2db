@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       N4TaGe2
+_chemical_formula_sum              "N4 Ta1 Ge2"
+_cell_length_a       3.0807176314129716
+_cell_length_b       3.080894429014529
+_cell_length_c       30.990000000000006
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00415463362303
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  N   N1        1.0  0.3333193663302076  0.6666394671498201  0.38032845293807  1.0000
+  N   N2        1.0  0.9999807969538576  0.9999812745193108  0.4608982780067251  1.0000
+  N   N3        1.0  0.999980778120021  0.9999811137355209  0.5394968391722194  1.0000
+  N   N4        1.0  0.33331922130138414  0.6666393002772605  0.6200988779274648  1.0000
+  Ta  Ta1       1.0  0.6666467243928886  0.3333184569911688  0.5001980867558738  1.0000
+  Ge  Ge1       1.0  0.9999779456142227  0.9999702555033274  0.3999842380695769  1.0000
+  Ge  Ge2       1.0  0.9999776942553178  0.9999697408103452  0.600420928948407  1.0000

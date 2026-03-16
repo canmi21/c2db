@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Se4ZnGa2
+_chemical_formula_sum              "Se4 Zn1 Ga2"
+_cell_length_a       3.9205315810147034
+_cell_length_b       3.920523722222963
+_cell_length_c       33.63664651515548
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99993881902151
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Se  Se1       1.0  0.33332843021475483  0.6666551664228795  0.3567537564897625  1.0000
+  Se  Se2       1.0  0.6665965975669678  0.3332329025179064  0.6432462435102373  1.0000
+  Se  Se3       1.0  0.6666229763064678  0.3333077271078467  0.4603983043519885  1.0000
+  Se  Se4       1.0  0.3332789941667203  0.6666340960823157  0.5396040857809139  1.0000
+  Zn  Zn1       1.0  0.9999499720977388  0.9999840442323267  0.500001970874498  1.0000
+  Ga  Ga1       1.0  0.3332605185618722  0.666566590050316  0.6100116998104443  1.0000
+  Ga  Ga2       1.0  0.6666624200039868  0.3333196074606992  0.38998812327323845  1.0000

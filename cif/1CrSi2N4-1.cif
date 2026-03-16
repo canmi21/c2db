@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       N4CrSi2
+_chemical_formula_sum              "N4 Cr1 Si2"
+_cell_length_a       2.851513526208753
+_cell_length_b       2.8515784682492953
+_cell_length_c       30.904768500237633
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.0014529812506
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  N   N1        1.0  0.33330957158531194  0.6666317225318157  0.3882895935592505  1.0000
+  N   N2        1.0  0.9999907064102688  0.9999845039808544  0.4626945152040878  1.0000
+  N   N3        1.0  0.9999930252894293  0.9999913469245275  0.537311020531865  1.0000
+  N   N4        1.0  0.3333078944190379  0.6666297601157213  0.6117104064407496  1.0000
+  Cr  Cr1       1.0  0.6666581852889562  0.3333210133695751  0.5000032855785742  1.0000
+  Si  Si1       1.0  0.9999730280486584  0.999964943607269  0.40594439262878945  1.0000
+  Si  Si2       1.0  0.999975418621327  0.9999691600509146  0.5940635631021686  1.0000

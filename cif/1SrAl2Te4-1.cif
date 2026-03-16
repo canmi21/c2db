@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Te4SrAl2
+_chemical_formula_sum              "Te4 Sr1 Al2"
+_cell_length_a       4.380671979276035
+_cell_length_b       4.380675930086637
+_cell_length_c       35.29700962605999
+_cell_angle_alpha    90.00000000000001
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00086491262864
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Te  Te1       1.0  0.33326451747748065  0.6666176876444049  0.3399721428848842  1.0000
+  Te  Te2       1.0  0.666608854414697  0.33329185854673044  0.6600278571151158  1.0000
+  Te  Te3       1.0  0.6666689979160083  0.3332679222908697  0.4436296024663525  1.0000
+  Te  Te4       1.0  0.3332891851046266  0.6666399908326875  0.5563742115417853  1.0000
+  Sr  Sr1       1.0  0.999994414386684  0.9999698533956396  0.5000017112282287  1.0000
+  Al  Al1       1.0  0.33327255091584335  0.6666330295071928  0.6278139761429526  1.0000
+  Al  Al2       1.0  0.6666013055378451  0.33327965528821113  0.37218745227133293  1.0000

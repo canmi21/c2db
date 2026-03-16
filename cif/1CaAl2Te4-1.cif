@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Te4CaAl2
+_chemical_formula_sum              "Te4 Ca1 Al2"
+_cell_length_a       4.33128719740291
+_cell_length_b       4.33124086321291
+_cell_length_c       34.98073534071314
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99989591771113
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Te  Te1       1.0  0.33328396695269874  0.666629338246601  0.3430459618164036  1.0000
+  Te  Te2       1.0  0.6666120090317242  0.3332742849820556  0.6569540381835964  1.0000
+  Te  Te3       1.0  0.6666242150652727  0.3332668428777003  0.4483566163217919  1.0000
+  Te  Te4       1.0  0.3333211156034753  0.666650711405646  0.5516391769064046  1.0000
+  Ca  Ca1       1.0  0.9999705986995399  0.9999614631743873  0.49999834082049494  1.0000
+  Al  Al1       1.0  0.33326910204781307  0.6666203472749624  0.623842387225994  1.0000
+  Al  Al2       1.0  0.6666189800875371  0.3332971354568454  0.3761525853169925  1.0000

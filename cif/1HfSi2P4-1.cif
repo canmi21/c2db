@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       P4HfSi2
+_chemical_formula_sum              "P4 Hf1 Si2"
+_cell_length_a       3.6224774332433576
+_cell_length_b       3.622474604447469
+_cell_length_c       33.4418745316941
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.00000000000001
+_cell_angle_gamma    119.99983088959392
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  P   P1        1.0  0.3332831754349459  0.6666294890838165  0.35883254383020713  1.0000
+  P   P2        1.0  0.6666344716279192  0.3332865700231688  0.6411666320627832  1.0000
+  P   P3        1.0  0.6666180650536349  0.3332891207051524  0.4542610153693207  1.0000
+  P   P4        1.0  0.33329152473202905  0.6666229220550903  0.545742585315928  1.0000
+  Hf  Hf1       1.0  0.9999551503644908  0.9999559522491077  0.500009995991741  1.0000
+  Si  Si1       1.0  0.33330102998265193  0.6666210137267721  0.6123446443105575  1.0000
+  Si  Si2       1.0  0.6666165420028581  0.33329498541605423  0.3876526981236279  1.0000

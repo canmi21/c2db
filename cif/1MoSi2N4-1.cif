@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       N4MoSi2
+_chemical_formula_sum              "N4 Mo1 Si2"
+_cell_length_a       2.9117555040454235
+_cell_length_b       2.9118926279893387
+_cell_length_c       31.02534056858981
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00083979237749
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  N   N1        1.0  0.3333121406814962  0.6666321949015274  0.3867806051466476  1.0000
+  N   N2        1.0  0.9999919775136318  0.9999858240560362  0.4598988172864629  1.0000
+  N   N3        1.0  0.9999904031256726  0.9999816612071145  0.5400876429946663  1.0000
+  N   N4        1.0  0.33331143417064707  0.6666274825929531  0.6132193948533524  1.0000
+  Mo  Mo1       1.0  0.6666569876880286  0.3333168727043872  0.4999900316268108  1.0000
+  Si  Si1       1.0  0.9999776772025115  0.9999691159339251  0.40337441723258644  1.0000
+  Si  Si2       1.0  0.9999765761121784  0.9999654349454589  0.5966134608464617  1.0000

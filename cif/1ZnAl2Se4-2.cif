@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Se4ZnAl2
+_chemical_formula_sum              "Se4 Zn1 Al2"
+_cell_length_a       3.8889594907401666
+_cell_length_b       3.888959435290543
+_cell_length_c       33.557903442197876
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99995869570921
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Se  Se1       1.0  0.9999727826309547  0.9999754676188506  0.3575908733592225  1.0000
+  Se  Se2       1.0  0.9999433716988823  0.9999542279105638  0.6424091266407774  1.0000
+  Se  Se3       1.0  0.6666612455381586  0.3333207755904927  0.45940008874519817  1.0000
+  Se  Se4       1.0  0.3333093476960025  0.6666342683758476  0.5405864195863813  1.0000
+  Zn  Zn1       1.0  0.9999968363839554  0.999984597330048  0.5000061605027281  1.0000
+  Al  Al1       1.0  0.33327595876950483  0.6666201336744105  0.6099140392069125  1.0000
+  Al  Al2       1.0  0.6666405240638101  0.33331048453730805  0.39006475851178  1.0000

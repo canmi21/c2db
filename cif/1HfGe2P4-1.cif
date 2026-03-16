@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       P4HfGe2
+_chemical_formula_sum              "P4 Hf1 Ge2"
+_cell_length_a       3.7191621076610297
+_cell_length_b       3.718734221259051
+_cell_length_c       33.66068861116761
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99956893814378
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  P   P1        1.0  0.33228219814056487  0.665673792023079  0.3565037109785238  1.0000
+  P   P2        1.0  0.6671711767983283  0.333777059506963  0.6434984889734775  1.0000
+  P   P3        1.0  0.6668349748805791  0.33351030274020815  0.4561457463084366  1.0000
+  P   P4        1.0  0.33368918124507596  0.6670194101659737  0.5438572585251433  1.0000
+  Hf  Hf1       1.0  0.0002593189672878966  0.00025994051352378747  0.49999943929973445  1.0000
+  Ge  Ge1       1.0  0.3338159206886528  0.667090457069407  0.6128583867317523  1.0000
+  Ge  Ge2       1.0  0.6656450982528456  0.33236843144873257  0.38715165124445583  1.0000

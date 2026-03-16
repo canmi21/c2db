@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Se4CaAl2
+_chemical_formula_sum              "Se4 Ca1 Al2"
+_cell_length_a       4.000448875043925
+_cell_length_b       4.000439700131425
+_cell_length_c       34.0526123976124
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00014424382242
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Se  Se1       1.0  0.3332893786600452  0.6666140151987657  0.35239587083313995  1.0000
+  Se  Se2       1.0  0.6666195343838756  0.33330177451433685  0.64760412916686  1.0000
+  Se  Se3       1.0  0.6666272123426015  0.33328544117992537  0.45036817824071  1.0000
+  Se  Se4       1.0  0.333294778102737  0.6666265876752265  0.5496289238350835  1.0000
+  Ca  Ca1       1.0  0.9999614634670835  0.9999538754108819  0.49999905522286203  1.0000
+  Al  Al1       1.0  0.33328520269222156  0.6666374266283467  0.6171667835935954  1.0000
+  Al  Al2       1.0  0.66662232471772  0.3332808805070506  0.38283365294768273  1.0000

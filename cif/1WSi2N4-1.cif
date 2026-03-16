@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       N4WSi2
+_chemical_formula_sum              "N4 W1 Si2"
+_cell_length_a       2.9165797658855297
+_cell_length_b       2.916817314094731
+_cell_length_c       31.035609019218235
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00359009579735
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  N   N1        1.0  0.3333116274623123  0.6666266326507293  0.38665061099826165  1.0000
+  N   N2        1.0  0.9999928743809103  0.99998351834981  0.45962730585885464  1.0000
+  N   N3        1.0  0.9999928064738188  0.9999894334648836  0.5403864736389119  1.0000
+  N   N4        1.0  0.33331196488497516  0.6666288712252697  0.6133524910268707  1.0000
+  W   W1        1.0  0.6666583395259934  0.3333206510827256  0.5000070422132064  1.0000
+  Si  Si1       1.0  0.9999754387747266  0.9999653142655914  0.40312295293517364  1.0000
+  Si  Si2       1.0  0.9999756095945558  0.9999675806081518  0.5968880038071909  1.0000

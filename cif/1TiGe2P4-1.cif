@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       P4TiGe2
+_chemical_formula_sum              "P4 Ti1 Ge2"
+_cell_length_a       3.636203103867919
+_cell_length_b       3.6361982765684666
+_cell_length_c       33.51941198418975
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.00000000000001
+_cell_angle_gamma    119.99989441715209
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  P   P1        1.0  0.333275431536872  0.6666122261975775  0.35800150687786797  1.0000
+  P   P2        1.0  0.6666249154215114  0.3332992700039875  0.6419984931221319  1.0000
+  P   P3        1.0  0.6666320421641562  0.33329142794983074  0.45903174506889594  1.0000
+  P   P4        1.0  0.3333002459303001  0.6666262114378089  0.540967507822724  1.0000
+  Ti  Ti1       1.0  0.9999671064493331  0.9999594988590927  0.4999980824493948  1.0000
+  Ge  Ge1       1.0  0.3332899445980211  0.6666331535407488  0.6102663671113367  1.0000
+  Ge  Ge2       1.0  0.6666107546694632  0.33327860013837474  0.38972541534659483  1.0000

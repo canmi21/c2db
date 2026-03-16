@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Te4MgAl2
+_chemical_formula_sum              "Te4 Mg1 Al2"
+_cell_length_a       4.266026410937212
+_cell_length_b       4.266048527057662
+_cell_length_c       34.54680651083174
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99619948887418
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Te  Te1       1.0  0.3332874542665527  0.6666189355057954  0.34735482702974424  1.0000
+  Te  Te2       1.0  0.6666372198264765  0.3332777885649084  0.6526451729702558  1.0000
+  Te  Te3       1.0  0.6665996161139632  0.333351446047846  0.45549509700810004  1.0000
+  Te  Te4       1.0  0.3333387058602805  0.6665744741411279  0.5445119460634646  1.0000
+  Mg  Mg1       1.0  0.9999426714297779  0.9999647379463754  0.5000041627559123  1.0000
+  Al  Al1       1.0  0.33326765261616653  0.6666441628017443  0.6181699603562497  1.0000
+  Al  Al2       1.0  0.6666267779599379  0.33326859417037663  0.3818375132838053  1.0000

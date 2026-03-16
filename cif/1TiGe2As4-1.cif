@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       As4TiGe2
+_chemical_formula_sum              "As4 Ti1 Ge2"
+_cell_length_a       3.745170011435927
+_cell_length_b       3.745588376155485
+_cell_length_c       34.4794490220911
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.97798611930388
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  As  As1       1.0  0.3348109608831519  0.6647363439225027  0.3819023406614021  1.0000
+  As  As2       1.0  0.6655136868244428  0.3343710255646506  0.6519680994016501  1.0000
+  As  As3       1.0  0.6663662371833168  0.3340264459044442  0.4624527620495103  1.0000
+  As  As4       1.0  0.33295984098200715  0.6669975864729719  0.547575471375701  1.0000
+  Ti  Ti1       1.0  0.9997010774157649  0.000477184541460947  0.5038602971536229  1.0000
+  Ge  Ge1       1.0  0.3321558825188955  0.6677632310178546  0.618183821902322  1.0000
+  Ge  Ge2       1.0  0.6682062452659491  0.3313184459048929  0.3480242388321077  1.0000

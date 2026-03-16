@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       S4MgAl2
+_chemical_formula_sum              "S4 Mg1 Al2"
+_cell_length_a       3.71877383226919
+_cell_length_b       3.7187817259924123
+_cell_length_c       33.03945307537778
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00023327206536
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.33329450356312607  0.6666303611397697  0.36320213814141017  1.0000
+  S   S2        1.0  0.6666210922905322  0.3332796041415023  0.6367978618585898  1.0000
+  S   S3        1.0  0.6666340725136123  0.33330073369780044  0.458313107397343  1.0000
+  S   S4        1.0  0.33327445685140994  0.6666161489308003  0.5416682456061149  1.0000
+  Mg  Mg1       1.0  0.9999589154239658  0.9999628877338218  0.4999978507171907  1.0000
+  Al  Al1       1.0  0.33329266224562165  0.666613614208502  0.6074706049119757  1.0000
+  Al  Al2       1.0  0.6666243205411705  0.33329659008558193  0.3925078747742913  1.0000

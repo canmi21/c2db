@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       As4TiSi2
+_chemical_formula_sum              "As4 Ti1 Si2"
+_cell_length_a       3.702995062902988
+_cell_length_b       3.7029105425897613
+_cell_length_c       33.78619698102092
+_cell_angle_alpha    90.00000000000001
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99988244584283
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  As  As1       1.0  0.33335011993962516  0.6666936481921474  0.35517462964952484  1.0000
+  As  As2       1.0  0.6666002556396994  0.3332518472937863  0.6448253703504753  1.0000
+  As  As3       1.0  0.6665117654079732  0.3332001566028387  0.4566630979521035  1.0000
+  As  As4       1.0  0.3332930005337272  0.6666465846148935  0.5433364393926032  1.0000
+  Ti  Ti1       1.0  0.9999923083146163  0.9999636065160441  0.500000129593409  1.0000
+  Si  Si1       1.0  0.3332631016326096  0.666581889429483  0.6126536873216095  1.0000
+  Si  Si2       1.0  0.666690698131038  0.33336460475498314  0.387345894534544  1.0000

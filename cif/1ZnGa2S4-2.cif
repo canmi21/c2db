@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       S4ZnGa2
+_chemical_formula_sum              "S4 Zn1 Ga2"
+_cell_length_a       3.7269870736185324
+_cell_length_b       3.7269858481624243
+_cell_length_c       33.09176690600383
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.0000131228892
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.3332930478490029  0.6666250307449064  0.3626324967976351  1.0000
+  S   S2        1.0  0.6666154395714639  0.3332695176805411  0.6373719969773491  1.0000
+  S   S3        1.0  0.6666290933883473  0.3333048661685042  0.4613243787219231  1.0000
+  S   S4        1.0  0.33329167892185824  0.6666294569740614  0.5387126831531082  1.0000
+  Zn  Zn1       1.0  0.9999651541336937  0.9999742395653989  0.5000224035828849  1.0000
+  Ga  Ga1       1.0  0.3332806005318735  0.6666037592691098  0.606223372516228  1.0000
+  Ga  Ga2       1.0  0.6666249992816597  0.33329315379535673  0.3938120181131254  1.0000

@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       P4NbGe2
+_chemical_formula_sum              "P4 Nb1 Ge2"
+_cell_length_a       3.617707538578526
+_cell_length_b       3.617524882640608
+_cell_length_c       33.73594687436921
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99842166005655
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  P   P1        1.0  0.6672374913663792  0.33362680236309006  0.3557036666167199  1.0000
+  P   P2        1.0  0.00015652046264682178  8.049837336029967e-05  0.4575941862138729  1.0000
+  P   P3        1.0  0.9999425581324691  0.9999701611593756  0.5424295941397163  1.0000
+  P   P4        1.0  0.6658713194705086  0.3329258395160536  0.6442963333832801  1.0000
+  Nb  Nb1       1.0  0.6666684503259745  0.3333340183580071  0.5000153370225549  1.0000
+  Ge  Ge1       1.0  0.0006314707701705453  0.00032479294222019755  0.3875841556795047  1.0000
+  Ge  Ge2       1.0  0.9992927120946282  0.9996379851915529  0.6124188925958196  1.0000

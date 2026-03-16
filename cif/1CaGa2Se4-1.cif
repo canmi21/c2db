@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Se4CaGa2
+_chemical_formula_sum              "Se4 Ca1 Ga2"
+_cell_length_a       4.038732279564518
+_cell_length_b       4.038716954982487
+_cell_length_c       34.123437889388846
+_cell_angle_alpha    90.00000000000001
+_cell_angle_beta     89.99999999999999
+_cell_angle_gamma    119.99895092667695
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Se  Se1       1.0  0.33323993104108285  0.6666413957302986  0.3516671259423957  1.0000
+  Se  Se2       1.0  0.6666033541171146  0.33324891300769066  0.6483336009496368  1.0000
+  Se  Se3       1.0  0.6666517982259191  0.3333129694473835  0.451385950405489  1.0000
+  Se  Se4       1.0  0.3333608747788449  0.6666353432626969  0.5486222666697668  1.0000
+  Ca  Ca1       1.0  6.973184746777957e-06  0.9999718268184011  0.5000043476563866  1.0000
+  Ga  Ga1       1.0  0.3332642417512056  0.666584540326153  0.6171965732117883  1.0000
+  Ga  Ga2       1.0  0.6665728756628181  0.3333055490607201  0.38281157578557845  1.0000

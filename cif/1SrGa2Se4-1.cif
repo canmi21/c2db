@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Se4SrGa2
+_chemical_formula_sum              "Se4 Sr1 Ga2"
+_cell_length_a       4.099196095442816
+_cell_length_b       4.099218151699785
+_cell_length_c       34.42668385918905
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.0015631175068
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Se  Se1       1.0  0.333284830635987  0.6666372235280051  0.3485763449077282  1.0000
+  Se  Se2       1.0  0.666610833605341  0.33328977925531966  0.6514231360554847  1.0000
+  Se  Se3       1.0  0.666678926811436  0.33326072855084876  0.4466824416704724  1.0000
+  Se  Se4       1.0  0.33327099689004  0.6666344858728285  0.5533164450792264  1.0000
+  Sr  Sr1       1.0  0.9999646076561961  0.9999452233755498  0.49999974494569777  1.0000
+  Ga  Ga1       1.0  0.3332772603684467  0.6666246415385734  0.6212823781230622  1.0000
+  Ga  Ga2       1.0  0.6666123601146572  0.3333078392176049  0.3787166676626401  1.0000

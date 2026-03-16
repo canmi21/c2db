@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       S4CdGa2
+_chemical_formula_sum              "S4 Cd1 Ga2"
+_cell_length_a       3.817315793328767
+_cell_length_b       3.817293805373132
+_cell_length_c       33.3558054143831
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99989442773
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.9999791657146453  0.99996914428792  0.3597574650326259  1.0000
+  S   S2        1.0  0.9999576043499204  0.9999734255278001  0.6402425349673742  1.0000
+  S   S3        1.0  0.6666352405288148  0.33329667826504944  0.45625602705635393  1.0000
+  S   S4        1.0  0.33331345471071583  0.666644241963857  0.5437438331099226  1.0000
+  Cd  Cd1       1.0  0.9999768178204069  0.9999718878459246  0.5000008240946563  1.0000
+  Ga  Ga1       1.0  0.33329166281535333  0.6666415842415087  0.6105807911360598  1.0000
+  Ga  Ga2       1.0  0.6666461182814207  0.33330304831425733  0.38941772934506635  1.0000

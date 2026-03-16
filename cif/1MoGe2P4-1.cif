@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       P4MoGe2
+_chemical_formula_sum              "P4 Mo1 Ge2"
+_cell_length_a       3.538502235374992
+_cell_length_b       3.538567505304677
+_cell_length_c       33.7079906212425
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00061016920988
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  P   P1        1.0  0.6668108265022572  0.33340580122488706  0.3559986750571153  1.0000
+  P   P2        1.0  0.9997828787423524  0.9998910007965439  0.4586619548203038  1.0000
+  P   P3        1.0  0.9997761882390397  0.9998876481890611  0.5413247132865497  1.0000
+  P   P4        1.0  0.6667625623640882  0.33338162276401445  0.6440013249428846  1.0000
+  Mo  Mo1       1.0  0.6664458191543001  0.33322250558443745  0.4999926354322171  1.0000
+  Ge  Ge1       1.0  0.0001348101498060304  6.769283940262087e-05  0.38890307671685215  1.0000
+  Ge  Ge2       1.0  8.658288145870951e-05  4.3533108400382825e-05  0.611091893976996  1.0000

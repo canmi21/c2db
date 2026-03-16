@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Te4CdAl2
+_chemical_formula_sum              "Te4 Cd1 Al2"
+_cell_length_a       4.308377186298465
+_cell_length_b       4.307524247147853
+_cell_length_c       34.65678117050129
+_cell_angle_alpha    89.99999999999997
+_cell_angle_beta     90.00000000000007
+_cell_angle_gamma    120.0314867571547
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Te  Te1       1.0  0.9968658523429902  0.004346977092389567  0.3462525830360151  1.0000
+  Te  Te2       1.0  0.0013001370135896882  0.9978209534259863  0.653747416963985  1.0000
+  Te  Te3       1.0  0.6670617375452824  0.33237365891862736  0.45376367996963585  1.0000
+  Te  Te4       1.0  0.335126049349967  0.6646416064479992  0.5462330871508576  1.0000
+  Cd  Cd1       1.0  0.0012281171224741716  0.9983775076967575  0.499999975487004  1.0000
+  Al  Al1       1.0  0.3346153449253486  0.6646090292296852  0.6198483104051123  1.0000
+  Al  Al2       1.0  0.6636049935098834  0.337500433874273  0.38015911242269074  1.0000

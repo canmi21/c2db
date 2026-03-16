@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       N4VGe2
+_chemical_formula_sum              "N4 V1 Ge2"
+_cell_length_a       3.0418581832124856
+_cell_length_b       3.0419077649757478
+_cell_length_c       31.02
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.02652338810091
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  N   N1        1.0  0.33328315835195954  0.6666235337619384  0.3845192859485168  1.0000
+  N   N2        1.0  0.6666163079957409  0.33327595048874903  0.6154807124249632  1.0000
+  N   N3        1.0  0.6665346236768322  0.3331796186741954  0.4655832548189514  1.0000
+  N   N4        1.0  0.3332311311073156  0.6665864819037983  0.5344167418100512  1.0000
+  V   V1        1.0  0.00013204417812995124  0.00013170479044980314  0.5000000041297309  1.0000
+  Ge  Ge1       1.0  0.33327436426067975  0.6666186894437083  0.5950393699677309  1.0000
+  Ge  Ge2       1.0  0.6666265368754085  0.3332822277047234  0.40496062831537705  1.0000
